@@ -6,20 +6,25 @@
   "createdAt": "2020-05-28T16:15:12Z",
   "stats": {
     "stars": 0,
-    "repos": 39,
-    "publicRepos": 39,
+    "repos": 43,
+    "publicRepos": 43,
     "followers": 1,
-    "commits": 28,
+    "commits": 96,
     "privateContributions": 0,
-    "prs": 29,
+    "prs": 36,
     "issues": 13,
     "contributedTo": 0,
-    "totalContributions": 62,
-    "activeDays": 17,
-    "currentStreak": 0,
+    "totalContributions": 141,
+    "activeDays": 20,
+    "currentStreak": 1,
     "longestStreak": 4
   },
   "languages": [
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "size": 7804187
+    },
     {
       "name": "Python",
       "color": "#3572A5",
@@ -36,19 +41,14 @@
       "size": 7034297
     },
     {
-      "name": "PHP",
-      "color": "#4F5D95",
-      "size": 4499482
-    },
-    {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 3655059
+      "size": 4314873
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "size": 1241837
+      "size": 1277318
     },
     {
       "name": "Swift",
@@ -364,11 +364,11 @@
     },
     {
       "start": "2026-10-11",
-      "count": 5
+      "count": 15
     },
     {
       "start": "2026-10-18",
-      "count": 1
+      "count": 16
     },
     {
       "start": "2026-10-25",
@@ -380,7 +380,7 @@
     },
     {
       "start": "2026-11-08",
-      "count": 15
+      "count": 18
     },
     {
       "start": "2026-11-15",
@@ -392,7 +392,7 @@
     },
     {
       "start": "2026-11-29",
-      "count": 16
+      "count": 67
     }
   ],
   "pins": [
@@ -428,5 +428,5 @@
     "FPGA"
   ],
   "stampText": "open source · engineering · broadcast · ",
-  "stamp": "03.12.2026"
+  "stamp": "04.12.2026"
 }
