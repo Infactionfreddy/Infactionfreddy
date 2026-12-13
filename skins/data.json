@@ -15,7 +15,7 @@
     "issues": 13,
     "contributedTo": 0,
     "totalContributions": 236,
-    "activeDays": 26,
+    "activeDays": 23,
     "currentStreak": 3,
     "longestStreak": 4
   },
@@ -182,10 +182,6 @@
     }
   ],
   "weeks": [
-    {
-      "start": "2025-12-07",
-      "count": 8
-    },
     {
       "start": "2025-12-14",
       "count": 0
@@ -393,6 +389,10 @@
     {
       "start": "2026-12-06",
       "count": 67
+    },
+    {
+      "start": "2026-12-13",
+      "count": 0
     }
   ],
   "pins": [
@@ -428,5 +428,5 @@
     "FPGA"
   ],
   "stampText": "open source · engineering · broadcast · ",
-  "stamp": "12.12.2026"
+  "stamp": "13.12.2026"
 }
