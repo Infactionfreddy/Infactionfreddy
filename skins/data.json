@@ -23,12 +23,12 @@
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "size": 7963563
+      "size": 7998263
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 7736980
+      "size": 7734440
     },
     {
       "name": "C",
@@ -43,12 +43,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 4221013
+      "size": 4192947
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "size": 1255051
+      "size": 1250959
     },
     {
       "name": "Swift",
@@ -428,5 +428,5 @@
     "FPGA"
   ],
   "stampText": "open source · engineering · broadcast · ",
-  "stamp": "14.12.2026"
+  "stamp": "15.12.2026"
 }
