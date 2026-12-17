@@ -23,7 +23,7 @@
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "size": 7998561
+      "size": 7998830
     },
     {
       "name": "Python",
@@ -43,12 +43,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 4192697
+      "size": 4192472
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "size": 1250910
+      "size": 1250866
     },
     {
       "name": "Swift",
